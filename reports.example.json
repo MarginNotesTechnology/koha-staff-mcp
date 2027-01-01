@@ -1,0 +1,118 @@
+{
+  "reports": {
+    "101": {
+      "columns": [
+        "branch",
+        "count"
+      ],
+      "parameters": {
+        "branch": {
+          "name": "Branch|branches",
+          "allowed": [
+            "A",
+            "B"
+          ]
+        }
+      }
+    },
+    "102": {
+      "columns": [
+        "month",
+        "checkout_count",
+        "renewal_count",
+        "total_count"
+      ],
+      "parameters": {
+        "branch": {
+          "name": "Branch|branches",
+          "allowed": [
+            "A",
+            "B"
+          ]
+        },
+        "start": {
+          "name": "Start date|date"
+        },
+        "end": {
+          "name": "End date|date"
+        }
+      },
+      "recipe": "circulation:month"
+    },
+    "103": {
+      "columns": [
+        "title",
+        "checkout_count"
+      ],
+      "parameters": {
+        "branch": {
+          "name": "Branch|branches",
+          "allowed": [
+            "A",
+            "B"
+          ]
+        },
+        "start": {
+          "name": "Start date|date"
+        },
+        "end": {
+          "name": "End date|date"
+        }
+      },
+      "recipe": "checkouts:title:10",
+      "catalog_titles": true
+    },
+    "104": {
+      "columns": [
+        "item_type",
+        "checkout_count",
+        "renewal_count",
+        "total_count"
+      ],
+      "parameters": {
+        "branch": {
+          "name": "Branch|branches",
+          "allowed": [
+            "A",
+            "B"
+          ]
+        },
+        "start": {
+          "name": "Start date|date"
+        },
+        "end": {
+          "name": "End date|date"
+        }
+      },
+      "recipe": "circulation:item_type",
+      "item_types": {
+        "BK": "Books",
+        "DVD": "DVDs",
+        "AUDIOBOOK": "Audiobooks"
+      }
+    },
+    "105": {
+      "columns": [
+        "checkout_count",
+        "renewal_count",
+        "total_count"
+      ],
+      "parameters": {
+        "branch": {
+          "name": "Branch|branches",
+          "allowed": [
+            "A",
+            "B"
+          ]
+        },
+        "start": {
+          "name": "Start date|date"
+        },
+        "end": {
+          "name": "End date|date"
+        }
+      },
+      "recipe": "checkout_vs_renewal:total"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+test_editions_and_account (test_local_chat.Tests.test_editions_and_account) ... ok
+test_injection_and_repeat_blocked (test_local_chat.Tests.test_injection_and_repeat_blocked) ... ok
+test_model_cannot_invent_series_query (test_local_chat.Tests.test_model_cannot_invent_series_query) ... ok
+test_natural_language_catalog (test_local_chat.Tests.test_natural_language_catalog) ... ok
+test_no_env_or_prompt_persistence (test_local_chat.Tests.test_no_env_or_prompt_persistence) ... ok
+test_no_model_file_upload (test_local_chat.Tests.test_no_model_file_upload) ... ok
+test_redirect_not_followed_and_errors_sanitized (test_local_chat.Tests.test_redirect_not_followed_and_errors_sanitized) ... ok
+test_series_from_independent_bibliography (test_local_chat.Tests.test_series_from_independent_bibliography) ... ok
+test_unknown_write_or_cross_edition (test_local_chat.Tests.test_unknown_write_or_cross_edition) ... ok
+test_wrong_types_extra_keys (test_local_chat.Tests.test_wrong_types_extra_keys) ... ok
+test_bad_dates_no_network (test_report_builder.ApprovedRecipeTests.test_bad_dates_no_network) ... ok
+test_itemtype_label_and_unknown_code (test_report_builder.ApprovedRecipeTests.test_itemtype_label_and_unknown_code) ... ok
+test_monthly_params_exact_and_month_output (test_report_builder.ApprovedRecipeTests.test_monthly_params_exact_and_month_output) ... ok
+test_out_of_range_month_and_forbidden_column (test_report_builder.ApprovedRecipeTests.test_out_of_range_month_and_forbidden_column) ... ok
+test_recipe_config_cannot_enable_unrelated_title (test_report_builder.ApprovedRecipeTests.test_recipe_config_cannot_enable_unrelated_title) ... ok
+test_recipe_resolution_exact (test_report_builder.ApprovedRecipeTests.test_recipe_resolution_exact) ... ok
+test_title_only_reviewed_and_sanitized (test_report_builder.ApprovedRecipeTests.test_title_only_reviewed_and_sanitized) ... ok
+test_invalid_dates_and_injection (test_report_builder.DraftTests.test_invalid_dates_and_injection) ... ok
+test_monthly_draft_fixed_inclusive_exclusive (test_report_builder.DraftTests.test_monthly_draft_fixed_inclusive_exclusive) ... ok
+test_title_draft (test_report_builder.DraftTests.test_title_draft) ... ok
+test_arbitrary_text_or_nested_value_fails (test_reports.ReportTests.test_arbitrary_text_or_nested_value_fails) ... ok
+test_config_rejects_sensitive_fields (test_reports.ReportTests.test_config_rejects_sensitive_fields) ... ok
+test_cross_branch_output_blocked (test_reports.ReportTests.test_cross_branch_output_blocked) ... ok
+test_error_details_sanitized (test_reports.ReportTests.test_error_details_sanitized) ... ok
+test_exact_cookie_method_path_and_params (test_reports.ReportTests.test_exact_cookie_method_path_and_params) ... ok
+test_free_sql_parameter_blocked (test_reports.ReportTests.test_free_sql_parameter_blocked) ... ok
+test_invalid_origin (test_reports.ReportTests.test_invalid_origin) ... ok
+test_no_session_no_http (test_reports.ReportTests.test_no_session_no_http) ... ok
+test_redirect_not_followed (test_reports.ReportTests.test_redirect_not_followed) ... ok
+test_response_limit (test_reports.ReportTests.test_response_limit) ... ok
+test_unexpected_sensitive_column_fails (test_reports.ReportTests.test_unexpected_sensitive_column_fails) ... ok
+test_unknown_report_blocked_without_http (test_reports.ReportTests.test_unknown_report_blocked_without_http) ... ok
+test_ambiguous (test_series_authority.Tests.test_ambiguous) ... ok
+test_demo_and_limit (test_series_authority.Tests.test_demo_and_limit) ... ok
+test_invalid_inputs (test_series_authority.Tests.test_invalid_inputs) ... ok
+test_local_only (test_series_authority.Tests.test_local_only) ... ok
+test_not_found (test_series_authority.Tests.test_not_found) ... ok
+test_redirect_and_sanitized_error (test_series_authority.Tests.test_redirect_and_sanitized_error) ... ok
+test_remote (test_series_authority.Tests.test_remote) ... ok
+test_remote_contact_required (test_series_authority.Tests.test_remote_contact_required) ... ok
+test_exact_title_and_author (test_series_match.IdentityTests.test_exact_title_and_author) ... ok
+test_isbn_requires_title (test_series_match.IdentityTests.test_isbn_requires_title) ... ok
+test_truncation_never_claims_not_found (test_series_match.MatchTests.test_truncation_never_claims_not_found) ... ok
+test_unknown_and_ambiguous (test_series_match.MatchTests.test_unknown_and_ambiguous) ... ok
+test_auth_route (test_server.GateTests.test_auth_route) ... ok
+test_history_blocked (test_server.GateTests.test_history_blocked) ... ok
+test_methods (test_server.GateTests.test_methods) ... ok
+test_origin (test_server.GateTests.test_origin) ... ok
+test_redirect_not_followed (test_server.HTTPTests.test_redirect_not_followed) ... ok
+test_retry_and_redaction (test_server.HTTPTests.test_retry_and_redaction) ... ok
+test_availability_and_item (test_server.MCPIntegration.test_availability_and_item) ... ok
+test_branches (test_server.MCPIntegration.test_branches) ... ok
+test_catalog (test_server.MCPIntegration.test_catalog) ... ok
+test_holds (test_server.MCPIntegration.test_holds) ... ok
+test_invalid (test_server.MCPIntegration.test_invalid) ... ok
+test_overdues (test_server.MCPIntegration.test_overdues) ... ok
+test_patron (test_server.MCPIntegration.test_patron) ... ok
+test_period_comparison (test_server.MCPIntegration.test_period_comparison) ... ok
+test_renewal (test_server.MCPIntegration.test_renewal) ... ok
+test_report (test_server.MCPIntegration.test_report) ... ok
+test_series_authority_without_local_metadata (test_server.MCPIntegration.test_series_authority_without_local_metadata) ... ok
+test_series_contains_and_empty (test_server.MCPIntegration.test_series_contains_and_empty) ... ok
+test_series_exact_pagination_and_volume (test_server.MCPIntegration.test_series_exact_pagination_and_volume) ... ok
+test_structured_report_builder_and_run (test_server.MCPIntegration.test_structured_report_builder_and_run) ... ok
+test_tools (test_server.MCPIntegration.test_tools) ... ok
+test_exact_upstream_query_and_no_n_plus_one (test_server.SeriesQueryTests.test_exact_upstream_query_and_no_n_plus_one) ... ok
+
+----------------------------------------------------------------------
+Ran 66 tests in 64.039s
+
+OK
+
+Additional two-step tool test:
+test_two_step_availability (test_local_chat.Tests.test_two_step_availability) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 2.265s
+
+OK

@@ -1,0 +1,25 @@
+{
+  "series": [
+    {
+      "title": "The Lantern Bay Mysteries",
+      "aliases": ["Lantern Bay Mysteries"],
+      "author": "Avery Reed",
+      "synthetic": true,
+      "members": [
+        {"title": "The Clocktower Secret", "ordinal": 1},
+        {"title": "Fog over Lantern Bay", "ordinal": 2},
+        {"title": "The Lighthouse Cipher", "ordinal": 3}
+      ]
+    },
+    {
+      "title": "Woodland Tales",
+      "author": "Alex Example",
+      "synthetic": true,
+      "members": [
+        {"title": "Library Lantern", "ordinal": 1},
+        {"title": "Beneath the Pine Trees", "ordinal": 2},
+        {"title": "The Owl at Dawn", "ordinal": 3}
+      ]
+    }
+  ]
+}
